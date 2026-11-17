@@ -287,3 +287,90 @@ weights are included in the image, so retraining is not required.
 The API uses CPU inference and evaluation mode.
 
 ![Samples after 20 epochs](examples/gan/epoch_020.png)
+
+<!-- assignment4:start -->
+## Assignment 4: Energy-Based and Diffusion Image Generation
+
+This implementation adapts the Module 8 classroom examples to CIFAR-10
+RGB images. Both models generate unconditional 32x32 images.
+
+### Implementation and training
+
+- EBM: convolutional energy network trained on all 50,000 CIFAR-10
+  training images for 20 epochs, with batch size 128 and Adam
+  learning rate 0.0001. Training uses a replay buffer and 60 Langevin
+  steps per batch.
+- EBM inference freezes network parameters while computing gradients
+  with respect to the sampled images. The default is 256 sampling steps.
+- Diffusion: residual U-Net with widths 32, 64, 96, and 128, sinusoidal
+  noise-level embeddings, and an offset cosine schedule.
+- Diffusion training uses 49,000 training images and 1,000 validation
+  images from the CIFAR-10 training split, for 30 epochs. Batch size is
+  64; AdamW learning rate is 0.0002.
+- Diffusion inference uses EMA weights and the saved training-set
+  channel means and standard deviations. The default is 100 reverse
+  diffusion steps.
+- Final diffusion noise MSE: training 0.0541; validation 0.0544.
+- Training scripts, checkpoint metadata, metrics, and preview images
+  are included in the repository.
+
+### Docker deployment
+
+Run these commands from the repository root. Docker builds the CPU
+environment from `uv.lock` and includes the trained model checkpoints.
+Inference does not require a GPU or retraining.
+
+```bash
+docker build -t sps-genai-a4 .
+docker run -d --name sps-genai-a4 -p 127.0.0.1:8002:80 sps-genai-a4
+docker logs --tail 30 sps-genai-a4
+```
+
+Wait for `Application startup complete`, then open:
+http://127.0.0.1:8002/docs
+
+### API examples
+
+```bash
+curl --fail --silent --show-error --max-time 120 \
+  "http://127.0.0.1:8002/generate-image/ebm?num_images=4&steps=256&seed=42" \
+  --output examples/ebm/api_seed42.png
+
+curl --fail --silent --show-error --max-time 120 \
+  "http://127.0.0.1:8002/generate-image/diffusion?num_images=4&steps=100&seed=42" \
+  --output examples/diffusion/api_seed42.png
+```
+
+Both endpoints return a PNG image grid with content type `image/png`.
+
+| Parameter | EBM | Diffusion |
+| --- | --- | --- |
+| `num_images` | 1–16; default 4 | 1–16; default 4 |
+| `steps` | 1–512; default 256 | 1–200; default 100 |
+| `seed` | Optional integer, 0–4294967295 | Optional integer, 0–4294967295 |
+
+Fixed seeds support repeatable requests within the same environment.
+Invalid parameter values return HTTP 422. Missing model checkpoints
+return HTTP 503.
+
+### Optional local retraining
+
+```bash
+uv run --locked python train_ebm.py \
+  --epochs 20 --max-images 0 --device auto
+
+uv run --locked python train_diffusion.py \
+  --epochs 30 --max-images 0 --val-images 1000 --device auto
+```
+
+Training downloads CIFAR-10 into `data/`. Checkpoints and metrics are
+saved in `models/`; previews are saved in `examples/ebm/` and
+`examples/diffusion/`.
+
+### Generation quality
+
+Diffusion samples show object-like shapes and backgrounds, but remain
+blurry and sometimes distorted. EBM samples mainly show coarse,
+noisy color textures; reducing energy does not guarantee recognizable
+objects. These are small classroom models trained on 32x32 images.
+<!-- assignment4:end -->

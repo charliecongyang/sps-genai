@@ -12,6 +12,7 @@ from app.bigram_model import BigramModel
 from app.cnn_model import ImageClassifier
 from app.embedding_model import EmbeddingModel
 from app.gan_generator import GANImageGenerator
+from app.image_generation_api import router as image_generation_router
 
 
 app = FastAPI(title="Text, Embeddings, Image Classification and Generation API")
@@ -147,3 +148,6 @@ def generate_image(
         media_type="image/png",
         headers={"Cache-Control": "no-store"},
     )
+
+
+app.include_router(image_generation_router)

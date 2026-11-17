@@ -1,0 +1,204 @@
+{
+  "config": {
+    "epochs": 20,
+    "batch_size": 128,
+    "lr": 0.0001,
+    "alpha": 0.1,
+    "steps": 60,
+    "step_size": 10.0,
+    "noise_std": 0.005,
+    "preview_steps": 256,
+    "seed": 42,
+    "max_images": 0,
+    "device": "mps",
+    "model_dir": "/Users/charliecong/sps_genai/models",
+    "sample_dir": "/Users/charliecong/sps_genai/examples/ebm",
+    "dataset": "CIFAR-10",
+    "training_images": 50000,
+    "actual_device": "mps",
+    "image_size": 32,
+    "channels": 3
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": -0.005324979966208339,
+      "contrastive_loss": -0.0073061871474981305,
+      "regularization_loss": 0.001981207219697535,
+      "real_energy": -0.00443035639256239,
+      "fake_energy": 0.0028758307437598703,
+      "training_seconds": 61.04
+    },
+    {
+      "epoch": 2,
+      "loss": -0.00015069041028618812,
+      "contrastive_loss": -0.0005631253851950169,
+      "regularization_loss": 0.00041243497328832747,
+      "real_energy": -0.0021228543759137393,
+      "fake_energy": -0.0015597289948165417,
+      "training_seconds": 58.36
+    },
+    {
+      "epoch": 3,
+      "loss": 0.0009687340147607028,
+      "contrastive_loss": 0.0006584295137226581,
+      "regularization_loss": 0.00031030449956073427,
+      "real_energy": -0.0010236884394288063,
+      "fake_energy": -0.0016821179485321045,
+      "training_seconds": 58.04
+    },
+    {
+      "epoch": 4,
+      "loss": -2.0786862894892693e-05,
+      "contrastive_loss": -0.00014092947319149972,
+      "regularization_loss": 0.00012014260089723394,
+      "real_energy": 0.0005309830761700869,
+      "fake_energy": 0.0006719125478714704,
+      "training_seconds": 58.15
+    },
+    {
+      "epoch": 5,
+      "loss": 1.5180166754871606e-05,
+      "contrastive_loss": -7.474420055747032e-05,
+      "regularization_loss": 8.992436401778833e-05,
+      "real_energy": 0.0006331722892448307,
+      "fake_energy": 0.0007079164933413267,
+      "training_seconds": 57.94
+    },
+    {
+      "epoch": 6,
+      "loss": -0.0002392056935094297,
+      "contrastive_loss": -0.0003190862736478448,
+      "regularization_loss": 7.988058482646011e-05,
+      "real_energy": 0.0008805146032199264,
+      "fake_energy": 0.0011996008763089775,
+      "training_seconds": 58.11
+    },
+    {
+      "epoch": 7,
+      "loss": 8.958657130599022e-05,
+      "contrastive_loss": 5.457357913255692e-06,
+      "regularization_loss": 8.412921966519206e-05,
+      "real_energy": 0.000930585788358003,
+      "fake_energy": 0.0009251284318417311,
+      "training_seconds": 57.98
+    },
+    {
+      "epoch": 8,
+      "loss": 8.344830910675227e-05,
+      "contrastive_loss": 5.77611431479454e-06,
+      "regularization_loss": 7.767219053814188e-05,
+      "real_energy": 0.00039810461822897196,
+      "fake_energy": 0.0003923285088315606,
+      "training_seconds": 58.07
+    },
+    {
+      "epoch": 9,
+      "loss": 0.00011609874889720231,
+      "contrastive_loss": 5.507646972313523e-05,
+      "regularization_loss": 6.102227853727527e-05,
+      "real_energy": 0.0008254206953383982,
+      "fake_energy": 0.0007703442240878939,
+      "training_seconds": 58.17
+    },
+    {
+      "epoch": 10,
+      "loss": 0.0001452989974198863,
+      "contrastive_loss": 8.310245156288147e-05,
+      "regularization_loss": 6.219655012944714e-05,
+      "real_energy": 0.0007210181088373065,
+      "fake_energy": 0.0006379156529903412,
+      "training_seconds": 62.59
+    },
+    {
+      "epoch": 11,
+      "loss": 6.178847998380661e-06,
+      "contrastive_loss": -5.349971801042557e-05,
+      "regularization_loss": 5.967856401810423e-05,
+      "real_energy": 0.0002981958528235555,
+      "fake_energy": 0.00035169557098299267,
+      "training_seconds": 61.88
+    },
+    {
+      "epoch": 12,
+      "loss": 0.00012394473343621938,
+      "contrastive_loss": 6.381392315030097e-05,
+      "regularization_loss": 6.013081192271784e-05,
+      "real_energy": 0.00047242611128720457,
+      "fake_energy": 0.00040861218124628066,
+      "training_seconds": 62.05
+    },
+    {
+      "epoch": 13,
+      "loss": 0.00021823214651085437,
+      "contrastive_loss": 0.0001699503307789564,
+      "regularization_loss": 4.828181779826991e-05,
+      "real_energy": 0.0002208593562990427,
+      "fake_energy": 5.0909028202295307e-05,
+      "training_seconds": 62.62
+    },
+    {
+      "epoch": 14,
+      "loss": -3.419691481627524e-05,
+      "contrastive_loss": -9.452960029244423e-05,
+      "regularization_loss": 6.0332690211944284e-05,
+      "real_energy": -9.295972347259522e-05,
+      "fake_energy": 1.569875366985798e-06,
+      "training_seconds": 62.89
+    },
+    {
+      "epoch": 15,
+      "loss": 0.0002912649167422205,
+      "contrastive_loss": 0.0002335675599053502,
+      "regularization_loss": 5.7697358529549094e-05,
+      "real_energy": 0.0004194391068804543,
+      "fake_energy": 0.00018587154645472766,
+      "training_seconds": 63.32
+    },
+    {
+      "epoch": 16,
+      "loss": 0.00028263388926628974,
+      "contrastive_loss": 0.00021690714005380868,
+      "regularization_loss": 6.572674619499594e-05,
+      "real_energy": 0.0003976391327008605,
+      "fake_energy": 0.00018073199566453696,
+      "training_seconds": 63.61
+    },
+    {
+      "epoch": 17,
+      "loss": -3.004654310643673e-07,
+      "contrastive_loss": -6.051775768399239e-05,
+      "regularization_loss": 6.021729503700044e-05,
+      "real_energy": 0.0002336419475823641,
+      "fake_energy": 0.00029415971342474224,
+      "training_seconds": 63.75
+    },
+    {
+      "epoch": 18,
+      "loss": 0.00020254044510889798,
+      "contrastive_loss": 0.00014935129269957542,
+      "regularization_loss": 5.318914461764507e-05,
+      "real_energy": 0.0004088997173914686,
+      "fake_energy": 0.00025954842451959847,
+      "training_seconds": 64.55
+    },
+    {
+      "epoch": 19,
+      "loss": 0.00021532576123718173,
+      "contrastive_loss": 0.00017061713859438897,
+      "regularization_loss": 4.4708626927458684e-05,
+      "real_energy": 0.00024607984159141777,
+      "fake_energy": 7.546270251274109e-05,
+      "training_seconds": 64.79
+    },
+    {
+      "epoch": 20,
+      "loss": 0.00020534126420039683,
+      "contrastive_loss": 0.00016181160300970078,
+      "regularization_loss": 4.352965773025062e-05,
+      "real_energy": 0.0006054679602757096,
+      "fake_energy": 0.00044365635871887205,
+      "training_seconds": 64.76
+    }
+  ]
+}
