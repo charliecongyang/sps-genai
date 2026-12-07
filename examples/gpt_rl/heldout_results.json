@@ -1,0 +1,470 @@
+{
+  "model": "models/monte_cristo_gpt_rl.pt",
+  "max_new_tokens": 12,
+  "summary": {
+    "base": {
+      "total": 32,
+      "original": 0,
+      "clean": 0
+    },
+    "refined": {
+      "total": 32,
+      "original": 20,
+      "clean": 20
+    }
+  },
+  "samples": {
+    "base": [
+      {
+        "prompt": "who is the count",
+        "seed": 4200,
+        "reply": "eagerly this strain way more and i say to you he is",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who is the count",
+        "seed": 4201,
+        "reply": "and i will see only but me one thing that the secret",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who is the count",
+        "seed": 4202,
+        "reply": "due to the east edmond took six out of his heart sir",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who is the count",
+        "seed": 4203,
+        "reply": "said monte cristo but you will not uncommon to which a perfect",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "where is the ship",
+        "seed": 4204,
+        "reply": "exactly said the marble means a broker as for my cavern had",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "where is the ship",
+        "seed": 4205,
+        "reply": "arrested were connected to the baroness she has witnessed worse returned beauchamp",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "where is the ship",
+        "seed": 4206,
+        "reply": "the country when you should be ready of our race and a",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "where is the ship",
+        "seed": 4207,
+        "reply": "all means of a hole at this advice but it must be",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what did he see",
+        "seed": 4208,
+        "reply": "you tell me i did indeed marry the slightest feeling the governor",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what did he see",
+        "seed": 4209,
+        "reply": "perspiration that the movement of having recalled a pile of this thanks",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what did he see",
+        "seed": 4210,
+        "reply": "that if he said then turning round he is all the sympathy",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what did he see",
+        "seed": 4211,
+        "reply": "all my attendants just had hitherto elevated thomson french into the grotto",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who opened the door",
+        "seed": 4212,
+        "reply": "now of genoa he gave acquitted he consequently but the rich neighborhood",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who opened the door",
+        "seed": 4213,
+        "reply": "abundantly justified as to the aristocracy of sadness and having whom i",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who opened the door",
+        "seed": 4214,
+        "reply": "opened the captain gaumard for despair of the estate more dread can",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who opened the door",
+        "seed": 4215,
+        "reply": "from danglars wrinkles and by the way and villefort involuntarily stewards secretaries",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "where is the captain",
+        "seed": 4216,
+        "reply": "marked father if they placed at this moment it was precisely however",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "where is the captain",
+        "seed": 4217,
+        "reply": "what had a broker from villefort impassive to a son of the",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "where is the captain",
+        "seed": 4218,
+        "reply": "instead of catalepsy and dants balls in its humble right or the",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "where is the captain",
+        "seed": 4219,
+        "reply": "vice are doubtless very fine these lines and those with hatred of",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what happened that night",
+        "seed": 4220,
+        "reply": "were talking to him faith upon his abb if that it is",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what happened that night",
+        "seed": 4221,
+        "reply": "is it i am wont my own imagination in the ruins of",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what happened that night",
+        "seed": 4222,
+        "reply": "franz who was after a one of the night going on the",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what happened that night",
+        "seed": 4223,
+        "reply": "to resist himself on the stairs cried morrel it is impossible for",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who is the prisoner",
+        "seed": 4224,
+        "reply": "0147m was cut off el giglio to usual frightened and none by",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who is the prisoner",
+        "seed": 4225,
+        "reply": "of poor shipowner made no no replied that this englishman might be",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who is the prisoner",
+        "seed": 4226,
+        "reply": "in the morning of preventing at the same time in speculations a",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who is the prisoner",
+        "seed": 4227,
+        "reply": "on his energetic few eye in the past of built corsican impatience",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what did she say",
+        "seed": 4228,
+        "reply": "inquired he who live them a prisoner as usual as you 0119m",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what did she say",
+        "seed": 4229,
+        "reply": "what happen as he lived it was concealed that when the count",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what did she say",
+        "seed": 4230,
+        "reply": "inquired the marquis perhaps albert was abruptly in the pocketbook 0259m the",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what did she say",
+        "seed": 4231,
+        "reply": "replied franz and how can find teach a thousand times i can",
+        "format_ok": false,
+        "clean_ok": false
+      }
+    ],
+    "refined": [
+      {
+        "prompt": "who is the count",
+        "seed": 4200,
+        "reply": "answer the almost way gladly end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "who is the count",
+        "seed": 4201,
+        "reply": "end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who is the count",
+        "seed": 4202,
+        "reply": "due answer calculation around end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who is the count",
+        "seed": 4203,
+        "reply": "answer the dainty dated 10th end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "where is the ship",
+        "seed": 4204,
+        "reply": "exactly eulogies liberated marble means suggested end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "where is the ship",
+        "seed": 4205,
+        "reply": "answer me how end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "where is the ship",
+        "seed": 4206,
+        "reply": "answer himself when solitude provenal end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "where is the ship",
+        "seed": 4207,
+        "reply": "answer the end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "what did he see",
+        "seed": 4208,
+        "reply": "everywhere end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what did he see",
+        "seed": 4209,
+        "reply": "perspiration answer the end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what did he see",
+        "seed": 4210,
+        "reply": "answer the almost mans eye but end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "what did he see",
+        "seed": 4211,
+        "reply": "answer her survey end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "who opened the door",
+        "seed": 4212,
+        "reply": "now strengthened replied he end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who opened the door",
+        "seed": 4213,
+        "reply": "abundantly justified past end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "who opened the door",
+        "seed": 4214,
+        "reply": "answer the end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "who opened the door",
+        "seed": 4215,
+        "reply": "answer danglars decided drew arise end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "where is the captain",
+        "seed": 4216,
+        "reply": "marked doctor end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "where is the captain",
+        "seed": 4217,
+        "reply": "what had commence end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "where is the captain",
+        "seed": 4218,
+        "reply": "answer his austerlitz terrified dants balls in its sheath end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "where is the captain",
+        "seed": 4219,
+        "reply": "captains answer tonight ease concerned these end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what happened that night",
+        "seed": 4220,
+        "reply": "were talking trouble end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what happened that night",
+        "seed": 4221,
+        "reply": "is exactly 48000 end",
+        "format_ok": false,
+        "clean_ok": false
+      },
+      {
+        "prompt": "what happened that night",
+        "seed": 4222,
+        "reply": "answer the end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "what happened that night",
+        "seed": 4223,
+        "reply": "answer the opening five hundred end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "who is the prisoner",
+        "seed": 4224,
+        "reply": "answer his father end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "who is the prisoner",
+        "seed": 4225,
+        "reply": "answer then answered this moment end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "who is the prisoner",
+        "seed": 4226,
+        "reply": "answer frankly once end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "who is the prisoner",
+        "seed": 4227,
+        "reply": "answer his energetic few eye end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "what did she say",
+        "seed": 4228,
+        "reply": "answer frankly unknown precarious fell behind pain end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "what did she say",
+        "seed": 4229,
+        "reply": "answer the end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "what did she say",
+        "seed": 4230,
+        "reply": "answer the end",
+        "format_ok": true,
+        "clean_ok": true
+      },
+      {
+        "prompt": "what did she say",
+        "seed": 4231,
+        "reply": "answer evident fernand now i trust end",
+        "format_ok": true,
+        "clean_ok": true
+      }
+    ]
+  }
+}

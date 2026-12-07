@@ -374,3 +374,34 @@ blurry and sometimes distorted. EBM samples mainly show coarse,
 noisy color textures; reducing energy does not guarantee recognizable
 objects. These are small classroom models trained on 32x32 images.
 <!-- assignment4:end -->
+
+## Assignment 5: Reinforcement Learning for Formatted Text
+
+I used REINFORCE to post-train the Module 9 classroom GPT, which was trained on text from *The Count of Monte Cristo*. The target format is `answer <body> end`. The reward gives partial credit for the opening and closing markers. A second training round penalizes extra markers inside the body.
+
+On eight held-out prompts with four fixed seeds each, the base model produced 0/32 replies in the strict format. After RL post-training, 20/32 replies (62.5%) passed. This measures format compliance, not factual accuracy.
+
+Run the API from the repository root:
+
+```bash
+docker build -t sps-genai-a5 .
+docker run --rm -p 127.0.0.1:8007:80 sps-genai-a5
+```
+
+From another terminal, send a request:
+
+```bash
+curl -sS -X POST 'http://127.0.0.1:8007/generate-text/rl' \
+  -H 'Content-Type: application/json' \
+  -d '{"prompt":"who is the count","seed":4200}'
+```
+
+Example response from the tested container:
+
+```json
+{"reply":"answer the almost way gladly end","seed":4200,"format_ok":true,"clean_ok":true}
+```
+
+The seed is optional. The API samples up to 12 new words and stops if the model generates `end`. It returns the sampled reply even when the format fails. `format_ok` checks for the opening marker, a body word, and the closing marker. `clean_ok` also requires each marker to appear exactly once.
+
+Training: `train_gpt_base.ipynb` and `gpt_format_rl.py`. The API loads `models/monte_cristo_gpt_rl.pt` without retraining. All 32 before-and-after samples are in `examples/gpt_rl/heldout_results.json`.

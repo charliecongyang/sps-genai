@@ -15,6 +15,7 @@ RUN uv sync --locked --no-dev --no-install-project --no-cache
 COPY app ./app
 COPY models ./models
 RUN test -s models/cifar10_cnn.pt && test -s models/mnist_gan_generator.pt && test -s models/cifar10_ebm.pt && test -s models/cifar10_diffusion.pt
+RUN test -s models/monte_cristo_gpt_rl.pt
 
 EXPOSE 80
 

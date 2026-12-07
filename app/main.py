@@ -13,9 +13,10 @@ from app.cnn_model import ImageClassifier
 from app.embedding_model import EmbeddingModel
 from app.gan_generator import GANImageGenerator
 from app.image_generation_api import router as image_generation_router
-
+from app.gpt_rl_api import router as gpt_rl_router
 
 app = FastAPI(title="Text, Embeddings, Image Classification and Generation API")
+app.include_router(gpt_rl_router)
 
 corpus = [
     "The Count of Monte Cristo is a novel written by Alexandre Dumas. "
